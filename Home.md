@@ -1,3 +1,3 @@
 Welcome to the fuel-ignition wiki!
 
-* [Registration Codes from a USB Stick for registration workflow with combustion](https://github.com/openSUSE/fuel-ignition/wiki/Registration-Codes-from-a-USB-Stick-for-registration-workflow-with-combustion)
+* [How to store Registration Codes on an USB Stick which will be used for combustion registration workflow](https://github.com/openSUSE/fuel-ignition/wiki/How-to-store-Registration-Codes-on-an-USB-Stick-which-will-be-used-for-combustion-registration-workflow)
